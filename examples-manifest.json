@@ -325,6 +325,20 @@
     ]
   },
   {
+    "fname": "http-integrations/wienergy/wienergy-surplus-relay_vc.shelly.js",
+    "title": "WiEnergy energy community surplus to relay",
+    "description": "Switches a relay (boiler, heating rod, SG-Ready contact) on while the WiEnergy energy community (Vienna, Austria) forecasts a surplus for the current quarter-hour. Community dropdown, modes with Austrian SNAP/WiNAP grid tariff windows, backup run, boiler-full detection, energy counter and LED-ring colours, grouped as one card of Virtual Components.",
+    "doc": "http-integrations/wienergy/README.md",
+    "tags": [
+      "http",
+      "energy",
+      "solar",
+      "load-management",
+      "virtual-components",
+      "wienergy"
+    ]
+  },
+  {
     "fname": "lnm/input-group-switch-control.shelly.js",
     "title": "LNM Input to Group Switch Control",
     "description": "Sends multicast switch commands with LNM.Call when a local input receives single, double, or long push gestures.",
