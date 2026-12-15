@@ -2167,5 +2167,12 @@
     "title": "Recieve and display Door/Window state over LoRa",
     "description": "Example script with event handler that listens for lora messages with 'user' payload type\n\nIf doorWindowComponent is in the recieved data - show the result in virtual boolean component.",
     "doc": "lora/lora-wired-dw-state/README.md"
+  },
+  {
+    "fname": "mqtt/rs485-bridge/rs485-bridge.shelly.js",
+    "title": "Transparent RS485 to MQTT bridge",
+    "description": "Turns a Shelly Pro with the Pro Modbus RS485 Add-on into a transparent two-way bridge between an RS485 line and MQTT. The device never interprets the bus: it frames by line silence and forwards raw bytes as base64, so any protocol can be decoded on the receiving side. Announces itself over Home Assistant MQTT discovery and also accepts frames over plain HTTP, so it works with no broker at all. (Requires firmware version: 2.0 or newer and Pro Modbus RS485 Add-on hardware)",
+    "doc": "mqtt/rs485-bridge/README.md",
+    "tags": ["mqtt", "rs485", "home-assistant", "serial", "uart"]
   }
 ]
