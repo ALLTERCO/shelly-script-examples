@@ -16,6 +16,7 @@ Use these when you need Shelly to talk to external services or expose data via H
 - `push-pushed/push-pushed.shelly.js`
 - `tasmota/mitsubishi-heavy-ac/mitsubishi_heavy_ac_vc.shelly.js` - production (see `tasmota/README.md`)
 - `telegram/telegram-interaction.shelly.js` (see `telegram/README.md`)
+- `wienergy/wienergy-surplus-relay_vc.shelly.js` - production (see `wienergy/README.md`)
 
 
 ## Guides
@@ -27,3 +28,4 @@ Use these when you need Shelly to talk to external services or expose data via H
 - `tasmota/README.md` - Shelly-to-Tasmota control relationship and collection overview.
 - `tasmota/mitsubishi-heavy-ac/README.md` - Mitsubishi Heavy AC control flow, target mapping, and endpoint setup.
 - `telegram/README.md` - Telegram bot setup and command configuration.
+- `wienergy/README.md` - WiEnergy energy community surplus forecast to relay: setup, components and switching rules.
